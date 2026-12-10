@@ -1,57 +1,73 @@
-# Hi, I'm Prasetyo Bayu Aji
+<!-- Animated Wave Header -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e1b4b,100:0ea5e9&height=220&section=header&text=NAMA%20KAMU&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Professional%20Vibe%20Coder%20|%20Web%20Developer&descAlignY=60&descSize=18" width="100%" />
+</div>
 
-**Professional Vibe Coder | Web Developer**
+<!-- Animated Typing SVG -->
+<div align="center">
+  <a href="https://github.com/USERNAME">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Professional+Vibe+Coder;HTML5+%E2%80%A2+JavaScript+%E2%80%A2+Node.js;Crafting+Modern+%26+High-Velocity+Web+Apps;API+%26+Backend+System+Architect" alt="Typing SVG" />
+  </a>
+</div>
 
-Turning ideas into clean, functional, and production-ready web applications. I focus on rapid development, modern interfaces, and seamless API integrations—bridging creative intuition with solid engineering practices.
+<br/>
 
----
+<!-- Tech Stack (Rounded Dark Icons) -->
+<div align="center">
+  <h3>Tech Stack & Tools</h3>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,express,tailwind,git,github,vscode,npm,postman,mysql&theme=dark&perline=6" />
+  </a>
+</div>
 
-### Core Philosophy
-- **Ship Fast, Keep It Clean:** High-velocity development without sacrificing code readability or UI precision.
-- **Modern Aesthetics:** Minimalist, responsive, and distraction-free user interfaces.
-- **Production Ready:** Built with real-world deployment, performance, and security hygiene in mind.
+<br/>
 
----
+<!-- Rounded Glowing Stats Cards -->
+<div align="center">
+  <h3>GitHub Analytics</h3>
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&bg_color=0d1117&title_color=38bdf8&icon_color=818cf8&text_color=e2e8f0&border_color=1e293b&border_radius=16" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&bg_color=0d1117&title_color=38bdf8&text_color=e2e8f0&border_color=1e293b&border_radius=16" />
+</div>
 
-### Tech Stack
+<br/>
 
-**Languages & Markup**
+<!-- Rounded Streak Stats -->
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=USERNAME&background=0d1117&border=1e293b&stroke=1e293b&ring=38bdf8&fire=818cf8&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=38bdf8&sideLabels=94a3b8&dates=64748b&border_radius=16" />
+</div>
 
-![HTML5](https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3&logoColor=1572B6)
-![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+<br/>
 
-**Backend & Runtime**
+<!-- Rounded Activity Graph -->
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=USERNAME&bg_color=0d1117&color=38bdf8&line=818cf8&point=ffffff&area=true&area_color=1e1b4b&border_color=1e293b&radius=16&hide_border=false" width="95%" />
+</div>
 
-![Node.js](https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=nodedotjs&logoColor=339933)
-![Express.js](https://img.shields.io/badge/Express.js-111111?style=for-the-badge&logo=express&logoColor=FFFFFF)
-![REST API](https://img.shields.io/badge/REST_API-111111?style=for-the-badge&logo=fastapi&logoColor=009688)
+<br/>
 
-**Tools & Workflow**
+<!-- Connect Section (Rounded Icons) -->
+<div align="center">
+  <h3>Connect With Me</h3>
+  <a href="https://linkedin.com/in/USERNAME" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="42" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://instagram.com/USERNAME" target="_blank">
+    <img src="https://skillicons.dev/icons?i=instagram&theme=dark" width="42" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://discord.com/users/USERID" target="_blank">
+    <img src="https://skillicons.dev/icons?i=discord&theme=dark" width="42" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:emailkamu@example.com">
+    <img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="42" />
+  </a>
+</div>
 
-![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=FFFFFF)
-![VS Code](https://img.shields.io/badge/VS_Code-111111?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
-![NPM](https://img.shields.io/badge/NPM-111111?style=for-the-badge&logo=npm&logoColor=CB3837)
+<br/>
 
----
-
-### What I Build
-- **Web Applications:** Full-stack dashboards, management systems, and interactive web tools.
-- **API Integrations:** Connecting third-party services, payment gateways, and automated notification systems.
-- **UI/UX Engineering:** Responsive layouts, smooth micro-interactions, and dark-mode-first designs.
-
----
-
-### GitHub Overview
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117)
-
----
-
-### Connect
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=FFFFFF)](https://yourwebsite.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://linkedin.com/in/USERNAME)
-[![Email](https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:youremail@example.com)
+<!-- Animated Wave Footer -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e1b4b,100:0d1117&height=120&section=footer" width="100%" />
+</div>

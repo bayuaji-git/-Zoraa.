@@ -23,7 +23,8 @@
     .proj-title { font: 700 17px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #f8fafc; }
     .proj-desc { font: 400 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #94a3b8; }
     .tag-text { font: 600 11px ui-monospace, SFMono-Regular, monospace; fill: #38bdf8; }
-    .status-text { font: 600 10px ui-monospace, SFMono-Regular, monospace; fill: #22d3ee; }
+    .status-cyan { font: 600 10px ui-monospace, SFMono-Regular, monospace; fill: #22d3ee; }
+    .status-indigo { font: 600 10px ui-monospace, SFMono-Regular, monospace; fill: #818cf8; }
 
     @keyframes glowPulse {
       0%, 100% { stroke-opacity: 0.35; }
@@ -40,7 +41,6 @@
   </style>
 
   <g clip-path="url(#proj-clip)">
-    
     <rect x="2" y="2" width="846" height="256" rx="22" fill="url(#proj-bg)" />
     <text x="36" y="38" class="section-label">FEATURED PROJECTS</text>
 
@@ -49,11 +49,10 @@
       <rect class="card-1" x="0" y="0" width="248" height="174" rx="16" fill="url(#card-surface)" stroke="#38bdf8" stroke-width="1.2" />
       <rect x="0" y="0" width="248" height="3" rx="1.5" fill="url(#accent-line)" />
       <circle class="live-dot" cx="24" cy="28" r="3.5" fill="#22d3ee" />
-      <text x="34" y="31" class="status-text">PRODUCTION</text>
+      <text x="34" y="31" class="status-cyan">PRODUCTION</text>
       <text x="20" y="64" class="proj-title">Project Alpha</text>
       <text x="20" y="88" class="proj-desc">Full-stack web app with</text>
       <text x="20" y="106" class="proj-desc">real-time dashboard &amp; API.</text>
-      
       <rect x="20" y="132" width="64" height="24" rx="12" fill="#0f172a" stroke="#1e293b" />
       <text x="32" y="148" class="tag-text">Node.js</text>
       <rect x="92" y="132" width="54" height="24" rx="12" fill="#0f172a" stroke="#1e293b" />
@@ -65,11 +64,10 @@
       <rect class="card-2" x="0" y="0" width="248" height="174" rx="16" fill="url(#card-surface)" stroke="#818cf8" stroke-width="1.2" />
       <rect x="0" y="0" width="248" height="3" rx="1.5" fill="url(#accent-line)" />
       <circle class="live-dot" cx="24" cy="28" r="3.5" fill="#818cf8" />
-      <text x="34" y="31" class="status-text" fill="#818cf8">ACTIVE</text>
+      <text x="34" y="31" class="status-indigo">ACTIVE</text>
       <text x="20" y="64" class="proj-title">Project Beta</text>
       <text x="20" y="88" class="proj-desc">Automated payment &amp; webhook</text>
       <text x="20" y="106" class="proj-desc">gateway integration service.</text>
-      
       <rect x="20" y="132" width="76" height="24" rx="12" fill="#0f172a" stroke="#1e293b" />
       <text x="32" y="148" class="tag-text">REST API</text>
       <rect x="104" y="132" width="68" height="24" rx="12" fill="#0f172a" stroke="#1e293b" />
@@ -81,11 +79,10 @@
       <rect class="card-3" x="0" y="0" width="248" height="174" rx="16" fill="url(#card-surface)" stroke="#22d3ee" stroke-width="1.2" />
       <rect x="0" y="0" width="248" height="3" rx="1.5" fill="url(#accent-line)" />
       <circle class="live-dot" cx="24" cy="28" r="3.5" fill="#38bdf8" />
-      <text x="34" y="31" class="status-text">OPEN SOURCE</text>
+      <text x="34" y="31" class="status-cyan">OPEN SOURCE</text>
       <text x="20" y="64" class="proj-title">Project Gamma</text>
       <text x="20" y="88" class="proj-desc">High-velocity UI toolkit with</text>
       <text x="20" y="106" class="proj-desc">dark-and-glow components.</text>
-      
       <rect x="20" y="132" width="84" height="24" rx="12" fill="#0f172a" stroke="#1e293b" />
       <text x="32" y="148" class="tag-text">JavaScript</text>
       <rect x="112" y="132" width="50" height="24" rx="12" fill="#0f172a" stroke="#1e293b" />
@@ -93,6 +90,5 @@
     </g>
   </g>
 
-  
   <rect x="2" y="2" width="846" height="256" rx="22" stroke="#1e293b" stroke-width="1.5" />
 </svg>

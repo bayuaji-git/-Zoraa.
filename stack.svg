@@ -1,0 +1,59 @@
+<svg fill="none" viewBox="0 0 850 130" width="850" height="130" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="card-bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="stack-clip">
+      <rect x="2" y="2" width="846" height="126" rx="20" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .label { font: 700 12px ui-monospace, SFMono-Regular, monospace; fill: #64748b; letter-spacing: 2px; }
+    .pill-text { font: 600 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #e2e8f0; text-anchor: middle; }
+    @keyframes sweep {
+      0% { transform: translateX(-300px); }
+      100% { transform: translateX(950px); }
+    }
+    .beam { animation: sweep 4.5s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#stack-clip)">
+    <rect x="2" y="2" width="846" height="126" rx="20" fill="url(#card-bg)" />
+    <rect class="beam" x="0" y="0" width="220" height="130" fill="url(#shimmer)" transform="skewX(-20)" />
+
+    <text x="36" y="38" class="label">CORE ARSENAL</text>
+
+    
+    <g transform="translate(36, 56)">
+      <rect x="0" y="0" width="92" height="38" rx="19" fill="#111827" stroke="#f97316" stroke-opacity="0.5" />
+      <text x="46" y="24" class="pill-text">HTML5</text>
+
+      <rect x="104" y="0" width="86" height="38" rx="19" fill="#111827" stroke="#38bdf8" stroke-opacity="0.5" />
+      <text x="147" y="24" class="pill-text">CSS3</text>
+
+      <rect x="202" y="0" width="118" height="38" rx="19" fill="#111827" stroke="#eab308" stroke-opacity="0.5" />
+      <text x="261" y="24" class="pill-text">JavaScript</text>
+
+      <rect x="332" y="0" width="104" height="38" rx="19" fill="#111827" stroke="#22c55e" stroke-opacity="0.5" />
+      <text x="384" y="24" class="pill-text">Node.js</text>
+
+      <rect x="448" y="0" width="106" height="38" rx="19" fill="#111827" stroke="#818cf8" stroke-opacity="0.5" />
+      <text x="501" y="24" class="pill-text">Express</text>
+
+      <rect x="566" y="0" width="110" height="38" rx="19" fill="#111827" stroke="#06b6d4" stroke-opacity="0.5" />
+      <text x="621" y="24" class="pill-text">REST API</text>
+
+      <rect x="688" y="0" width="90" height="38" rx="19" fill="#111827" stroke="#94a3b8" stroke-opacity="0.5" />
+      <text x="733" y="24" class="pill-text">Git</text>
+    </g>
+  </g>
+
+  <rect x="2" y="2" width="846" height="126" rx="20" stroke="#1e293b" stroke-width="1.5" />
+</svg>
